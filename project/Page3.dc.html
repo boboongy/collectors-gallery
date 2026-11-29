@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Onboarding — Drag the ones you love into your collection</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; }
+  * { box-sizing: border-box; }
+  a { color: inherit; }
+</style>
+</helmet>
+
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: {{bgColor}}; font-family: 'Plus Jakarta Sans', system-ui, sans-serif;">
+
+  <!-- eyebrow + headline + supporting copy, top third, left-aligned -->
+  <div style="position: absolute; top: 72px; left: 48px; right: 48px;">
+
+    <h1 style="margin: 0; font-size: 46px; line-height: 1.08; font-weight: 800; letter-spacing: -1px; color: #252525;">Drag the ones you love into your collection.</h1>
+    <p style="margin: 24px 0 0; max-width: 280px; font-size: 18px; line-height: 1.5; font-weight: 500; color: #4A4542;">Each day gets its own album. Only your collection goes to your gallery.</p>
+  </div>
+
+  <!-- back curated card, rotated left -->
+  <div aria-hidden="true" style="position: absolute; left: 114px; top: 419px; transform: rotate(-6deg); width: 105px; height: 135px; background: #000000; box-shadow: 0 16px 26px rgba(37,37,37,0.2)">
+    <div style="position: absolute; left: 8px; right: 8px; top: 8px; bottom: 8px; background: #F5F4F0;"></div>
+  </div>
+
+  <!-- front curated card, rotated right, larger -->
+  <div aria-hidden="true" style="position: absolute; left: 163px; top: 403px; transform: rotate(3deg); width: 119px; height: 149px; background: #000000; box-shadow: 0 16px 26px rgba(37,37,37,0.2)">
+    <div style="position: absolute; left: 8px; right: 8px; top: 8px; bottom: 8px; background: #F5F4F0;"></div>
+  </div>
+
+  <!-- drag-up arrow, from the thumbnail pool into the collection above -->
+  <div aria-hidden="true" style="position: absolute; left: 195px; top: 575px; transform: translateX(-50%); font-size: 30px; line-height: 1; font-weight: 700; color: #C9789F">↑</div>
+
+  <!-- pool of small thumbnails being dragged up -->
+  <div aria-hidden="true" style="position: absolute; left: 65px; top: 618px; width: 68px; height: 88px; background: #000000">
+    <div style="position: absolute; left: 6px; right: 6px; top: 6px; bottom: 6px; background: #F5F4F0;"></div>
+  </div>
+  <div aria-hidden="true" style="position: absolute; left: 161px; top: 618px; width: 68px; height: 88px; background: #000000">
+    <div style="position: absolute; left: 6px; right: 6px; top: 6px; bottom: 6px; background: #F5F4F0;"></div>
+  </div>
+  <div aria-hidden="true" style="position: absolute; left: 257px; top: 618px; width: 68px; height: 88px; background: #000000">
+    <div style="position: absolute; left: 6px; right: 6px; top: 6px; bottom: 6px; background: #F5F4F0;"></div>
+  </div>
+
+  <!-- onboarding progress indicator: step 3 of 4 -->
+  <div role="img" aria-label="Step 3 of 4" style="position: absolute; right: 168px; bottom: 22px; display: flex; align-items: center; gap: 8px">
+    <span style="width: 8px; height: 8px; border-radius: 999px; background: rgba(37,37,37,0.3); display: block;"></span>
+    <span style="width: 8px; height: 8px; border-radius: 999px; background: rgba(37,37,37,0.3); display: block;"></span>
+    <span style="width: 22px; height: 8px; border-radius: 999px; background: #252525; display: block;"></span>
+    <span style="width: 8px; height: 8px; border-radius: 999px; background: rgba(37,37,37,0.3); display: block;"></span>
+  </div>
+
+  <!-- primary CTA -->
+  <button type="button" style="position: absolute; right: 25px; bottom: 52px; height: 56px; padding: 0 40px; border: none; border-radius: 18px; background: {{ctaBg}}; color: #FFFFFF; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.1px; white-space: nowrap; cursor: pointer">Next</button>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"bgColor":{"editor":"color","default":"#F6E5EB","options":["#F6E5EB","#F8E7ED","#FDF3F6"]},"ctaBg":{"editor":"color","default":"#252525","options":["#252525","#123C5C","#2D7DA8"]},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      bgColor: this.props.bgColor ?? '#F6E5EB',
+      ctaBg: this.props.ctaBg ?? '#252525'
+    };
+  }
+}
+</script>
+</body>
+</html>

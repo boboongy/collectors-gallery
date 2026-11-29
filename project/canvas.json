@@ -1,0 +1,52 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Main.dc.html": {
+      "h": 844,
+      "title": "Onboarding — Page 1",
+      "w": 390,
+      "x": 0,
+      "y": 0
+    },
+    "Page2.dc.html": {
+      "h": 844,
+      "title": "Onboarding — Page 2",
+      "w": 390,
+      "x": 470,
+      "y": 0
+    },
+    "Page3.dc.html": {
+      "h": 844,
+      "title": "Onboarding — Page 3",
+      "w": 390,
+      "x": 940,
+      "y": 0
+    },
+    "Page4.dc.html": {
+      "h": 844,
+      "title": "Onboarding — Page 4",
+      "w": 390,
+      "x": 1410,
+      "y": 0
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-10-26T01:10:00+08:00",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "file": "Main.dc.html",
+    "view": "focused"
+  },
+  "notes": {},
+  "order": [
+    "Main.dc.html",
+    "Page2.dc.html",
+    "Page3.dc.html",
+    "Page4.dc.html"
+  ],
+  "pages": [],
+  "title": "Collector's Gallery — Onboarding"
+}

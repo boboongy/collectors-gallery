@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Onboarding — Keep the moments you actually want</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+  body { margin: 0; }
+  * { box-sizing: border-box; }
+  a { color: inherit; }
+</style>
+</helmet>
+
+<div style="width: 390px; height: 844px; position: relative; overflow: hidden; background: {{bgColor}}; font-family: 'Plus Jakarta Sans', system-ui, sans-serif;">
+
+  <!-- headline + supporting copy, top third, left-aligned -->
+  <div style="position: absolute; top: 88px; left: 48px; right: 48px;">
+    <h1 style="margin: 0; font-size: 52px; line-height: 1.05; font-weight: 800; letter-spacing: -1px; color: #252525;">Keep the moments you actually want.</h1>
+    <p style="margin: 24px 0 0; max-width: 280px; font-size: 18px; line-height: 1.5; font-weight: 500; color: #4A4542;">Capture freely. Sort later. Keep only what matters.</p>
+  </div>
+
+  <!-- single photo rectangle -->
+  <div aria-hidden="true" style="position: absolute; left: 184px; top: 477px; transform: translateX(-50%) rotate(8deg); width: 174px; height: 232px; background: #000000; box-shadow: 0 16px 26px rgba(37,37,37,0.2)">
+    <div style="position: absolute; left: 8px; right: 8px; top: 8px; bottom: 8px; background: {{pinkBg}};"></div>
+  </div>
+
+  <!-- third rectangle, copy of the first, on the left edge showing only its right half, overlapping the first -->
+  <div aria-hidden="true" style="position: absolute; left: -48px; top: 539px; width: 174px; height: 232px; background: #000000; box-shadow: 0 16px 26px rgba(37,37,37,0.2)">
+    <div style="position: absolute; left: 8px; right: 8px; top: 8px; bottom: 8px; background: {{pinkBg}};"></div>
+  </div>
+
+  <!-- second rectangle, upright, overlapping in front of the first -->
+  <div aria-hidden="true" style="position: absolute; left: 256px; top: 460px; transform: rotate(-6deg); width: 174px; height: 232px; background: #000000; box-shadow: 0 16px 26px rgba(37,37,37,0.2)">
+    <div style="position: absolute; left: 8px; right: 8px; top: 8px; bottom: 8px; background: {{pinkBg}};"></div>
+  </div>
+
+  <!-- onboarding progress indicator: step 1 of 4 -->
+  <div role="img" aria-label="Step 1 of 4" style="position: absolute; right: 168px; bottom: 22px; display: flex; align-items: center; gap: 8px">
+    <span style="width: 22px; height: 8px; border-radius: 999px; background: #252525; display: block;"></span>
+    <span style="width: 8px; height: 8px; border-radius: 999px; background: rgba(37,37,37,0.3); display: block;"></span>
+    <span style="width: 8px; height: 8px; border-radius: 999px; background: rgba(37,37,37,0.3); display: block;"></span>
+    <span style="width: 8px; height: 8px; border-radius: 999px; background: rgba(37,37,37,0.3); display: block;"></span>
+  </div>
+
+  <!-- primary CTA: content-width, rounded-rect (matching the reference's "Go to chill" button shape), held to the same 24px margin as the headline text -->
+
+
+<button type="button" style="position: absolute; right: 25px; bottom: 52px; height: 56px; padding: 0 40px; border: none; border-radius: 18px; background: {{ctaBg}}; color: #FFFFFF; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.1px; white-space: nowrap; cursor: pointer">Next</button></div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"bgColor":{"editor":"color","default":"#F6E5EB","options":["#F6E5EB","#F8E7ED","#FDF3F6"]},"pinkBg":{"editor":"color","default":"#F5F4F0","options":["#F5F4F0","#FFC5F3","#FFD0F6"]},"ctaBg":{"editor":"color","default":"#252525","options":["#252525","#123C5C","#2D7DA8"]},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      bgColor: this.props.bgColor ?? '#F6E5EB',
+      pinkBg: this.props.pinkBg ?? '#F5F4F0',
+      ctaBg: this.props.ctaBg ?? '#252525'
+    };
+  }
+}
+</script>
+</body>
+</html>
